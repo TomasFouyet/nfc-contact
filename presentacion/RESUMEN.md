@@ -78,8 +78,9 @@ presentación termine con la marca y el eslogan.
     ilustración.
   - **Maquetas de la tarjeta:** diseño conceptual, marcado así en las
     diapositivas 1 y 3. No es una fotografía de un producto fabricado.
-  - **Código QR real:** apunta a la demo del piloto
-    (`…/lab/m11-adaptativo/`), con datos ficticios.
+  - **Código QR real:** apunta a una página pública de demostración
+    (`…/nfc-contact/c/demo/`), idéntica a la que abre una tarjeta real del
+    panel: solo la ficha del contacto, con datos ficticios.
   - **No se usaron imágenes generadas con IA.**
 
 ## Supuestos y criterios de veracidad

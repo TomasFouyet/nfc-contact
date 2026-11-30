@@ -1,0 +1,12 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Rojas Ibáñez;Valentina;;;
+FN:Valentina Rojas Ibáñez
+ORG:Ejemplo Ingeniería SpA
+TITLE:Jefa de Proyectos
+TEL;TYPE=CELL,VOICE:+56900000101
+EMAIL;TYPE=INTERNET,WORK:valentina.rojas@example.com
+URL:https://example.com
+ADR;TYPE=WORK:;;Av. Ejemplo 1234;Santiago;;;Chile
+NOTE:Contacto de demostración (datos ficticios)
+END:VCARD
